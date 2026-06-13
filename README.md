@@ -1,6 +1,6 @@
 # Learn Python Easy Way
 
-A saffron-accented, beginner-friendly Streamlit learning app for **PGDM-BDA: Introduction to Programming and Tools**.
+A beginner-friendly Streamlit learning app for **PGDM-BDA: Introduction to Programming and Tools**.
 
 Built for first-time Python learners using the philosophy:
 
